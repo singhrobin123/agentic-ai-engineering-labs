@@ -11,6 +11,7 @@ Code-along notebook labs for the **Agentic AI Engineering** course. Each lab pai
 - **Recorded and live.** Most model replies are replayed from our real run, so you get the same replies we did. Your Python still runs, so your changes can change the result. A recorded reply is only replayed for the exact conversation we recorded; anything else asks you to run the model live, and is never made up.
 - **LIVE cells** generate new replies: in seconds on a GPU, or on a CPU (about 20–30 s each) when you set `RUN_LIVE_ON_CPU = True` in the setup cell.
 - **Stuck?** Every exercise has `hint("N")` and `resync("N")`.
+- **Colab's warning.** Colab says "This notebook was not authored by Google" for any notebook opened from GitHub. Read the code first if you like (it's all in this repo), then choose *Run anyway*.
 
 ## Run the checks locally
 ```bash

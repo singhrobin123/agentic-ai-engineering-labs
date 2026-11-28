@@ -268,6 +268,9 @@ def _passed(milestone):
 class NotYet(Exception):
     """Raised by a check, so 'Run all' stops at the first exercise that isn't done yet."""
 
+    def _render_traceback_(self):              # Jupyter/Colab: show one clear line, not a traceback into this file
+        return [f"NotYet: {self}"]
+
 
 def _fail(milestone, msg):
     print(f"✗ not yet: {msg}\n  Stuck? hint('{milestone}'), or globals().update(resync('{milestone}')) "
