@@ -41,7 +41,8 @@ code("""
 import os, subprocess, sys
 LAB_REPO = "https://github.com/singhrobin123/agentic-ai-engineering-labs"
 if not os.path.exists("helpers.py"):
-    subprocess.run(["git", "clone", "--depth", "1", LAB_REPO, "/content/lab"], check=True)
+    if not os.path.exists("/content/lab"):          # already fetched? (e.g. after a restart) then skip
+        subprocess.run(["git", "clone", "--depth", "1", LAB_REPO, "/content/lab"], check=True)
     os.chdir("/content/lab/lessons/L02/lab")
 sys.path.insert(0, os.getcwd())
 
